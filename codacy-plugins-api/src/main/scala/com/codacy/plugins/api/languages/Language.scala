@@ -100,7 +100,7 @@ object Languages {
   // Support startdate: Always
   case object Javascript
       extends Language(extensions = Set(".js", ".jsx", ".jsm", ".vue", ".mjs", ".cjs"),
-                       files = Set("package.json", "package-lock.json", "yarn.lock", "pnpm-lock.yaml"))
+                       files = Set("package.json", "package-lock.json", "yarn.lock", "pnpm-lock.yaml", "bun.lock"))
 
   case object Scala extends Language(extensions = Set(".scala"), files = Set("build.sbt.lock"))
 
