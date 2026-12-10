@@ -87,6 +87,7 @@ class LanguageSpec extends AnyWordSpec with Matchers with OptionValues {
                       "renv.lock" -> Languages.R,
                       ".Rprofile" -> Languages.R,
                       "Project.toml" -> Languages.Julia,
+                      "bun.lock" -> Languages.Javascript,
                       "dune-project" -> Languages.OCaml)
       cases.foreach {
         case (path, language) => Languages.forPath(path).value shouldBe language
